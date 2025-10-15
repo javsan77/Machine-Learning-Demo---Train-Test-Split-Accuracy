@@ -1,0 +1,23 @@
+{
+  // 🔒 Deshabilita GitHub Copilot solo en este workspace
+  "github.copilot.enable": {
+    "*": false
+  },
+
+  // 💡 Desactiva todas las sugerencias automáticas de código
+  "editor.quickSuggestions": {
+    "other": false,
+    "comments": false,
+    "strings": false
+  },
+
+  // 🚫 Evita que se muestre el panel de sugerencias
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.parameterHints.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+
+  // 🧘 Modo limpio sin popups de ayuda al escribir
+  "editor.hover.enabled": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.snippetSuggestions": "none"
+}
